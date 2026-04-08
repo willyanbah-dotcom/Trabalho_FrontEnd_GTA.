@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia GTA San Andreas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loginScreen" class="login-screen">
+        <div class="login-box">
+            <h2>Acesso Restrito</h2>
+            <p class="subtitle">Insira suas credenciais para ver o guia.</p>
+            <form id="loginForm">
+                <label for="username">Usuário:</label>
+                <input type="text" id="username" placeholder="ex: teste@bah" required>
+                
+                <label for="password">Senha:</label>
+                <input type="password" id="password" placeholder="ex: tche" required>
+                
+                <button type="submit" class="btn">Entrar</button>
+                <p id="errorMsg" class="error-msg"></p>
+            </form>
+        </div>
+    </div>
+
+    <div id="appContent" style="display: none;">
+        <header>
+            <nav class="navbar">
+                <h1>GTA SA Guide</h1>
+                <div class="nav-controls">
+                    <button id="themeToggle" class="btn">☀️ Tema Claro</button>
+                    <input type="text" id="searchInput" placeholder="Buscar dicas...">
+                </div>
+            </nav>
+        </header>
+
+        <div id="detailsModal" class="modal">
+            <div class="modal-content details-content">
+                <span class="close" id="closeDetails">&times;</span>
+                <h2 id="detailsTitle">Título</h2>
+                <p id="detailsText" style="margin-top: 15px; white-space: pre-wrap;"></p>
+            </div>
+        </div>
+
+        <main>
+            <section class="guide-grid" id="guideContainer">
+                <article class="card" data-title="Localização de Armas" data-desc="Encontrar as melhores armas no GTA San Andreas sem gastar um centavo na Ammu-Nation é essencial, especialmente para encarar as missões finais. A Minigun e a M4 são, sem dúvida, o 'padrão ouro' do arsenal do CJ.&#10;Aqui estão as localizações exatas para você buscá-las:&#10;&#10;🔫 Minigun (Metralhadora Giratória)&#10;A Minigun é a arma mais poderosa do jogo. Existem quatro locais principais, mas estes dois são os mais fáceis de acessar:&#10;&#10;• Las Venturas (Kincaid Bridge): Ela está localizada em um dos arcos de suporte da ponte ferroviária que liga San Fierro a Las Venturas. Você precisará de um Jetpack ou um helicóptero para pousar lá em cima e pegá-la.&#10;• Las Venturas (Estacionamento do Rockshore West): No subsolo do estacionamento multinível. É o lugar mais fácil de 'farmar': pegue a arma, salve o jogo por perto, e ela reaparecerá.&#10;• Área 69: Dentro da base militar no deserto. É perigoso, pois você ganha 5 estrelas de busca na hora, mas ela está lá em uma das salas de controle.&#10;• Toreno’s Ranch: Após completar todas as missões do Mike Toreno no deserto, a Minigun (junto com Lança-chamas e Sniper) aparecerá dentro da casa dele permanentemente.&#10;&#10;🔫 M4 (Rifle de Assalto)&#10;A M4 é superior à AK-47 em precisão e cadência de tiro. Você pode encontrá-la aqui:&#10;&#10;• Aeroporto de Los Santos: Entre as duas pistas de decolagem, ao sul do aeroporto, perto de uns painéis amarelos e brancos.&#10;• Aeroporto de Las Venturas (Las Venturas Airport): Próximo a um dos hangares, perto da pista.&#10;• Área 69: Também pode ser encontrada nos arredores da base militar.&#10;• San Fierro (Palisades): Atrás de um prédio no bairro de Palisades, perto da costa oeste.&#10;&#10;💡 Dica de Ouro: Munição Infinita&#10;Diferente dos jogos mais novos, no San Andreas você pode acumular munição facilmente. Se você encontrar a Minigun no estacionamento de Las Venturas, basta pegar a arma, entrar em um Safe House próximo para salvar o jogo e voltar lá. Ela terá reaparecido. Repita isso até ter milhares de balas.&#10;&#10;Atenção: Se você for preso ou morrer sem ter namorado a Katie Zhan ou a Barbara Schternvart, você perderá todas essas armas! Fique atento ao seu progresso com elas.">
+                    <img src="loc de armas.jfif" alt="Mapa de San Andreas mostrando localizações">
+                    <h3>Localização de Armas</h3>
+                    <p>Encontrar a Minigun e a M4 no mapa sem gastar nada na Ammu-Nation é essencial para o fim do jogo.</p>
+                    <button class="btn-card">Ler Dica Completa</button>
+                </article>
+
+                <article class="card" data-title="Carros Raros" data-desc="Encontrar carros raros no GTA San Andreas exige saber a diferença entre veículos que sempre aparecem em locais fixos e aqueles que só surgem em áreas de luxo ou após certas missões.&#10;Aqui estão os locais dos carros mais cobiçados e potentes do jogo:&#10;&#10;🏎️ Carros Esportivos e Super-Raros&#10;1. Infernus (O mais rápido)&#10;O Infernus é o carro mais veloz do jogo. Embora ele circule em áreas nobres, você pode encontrá-lo parado em:&#10;• Paradiso (San Fierro): Estacionado em uma das casas próximas à saída para a ponte Gant Bridge.&#10;• Downtown Los Santos: Frequentemente visto circulando perto do prédio da Los Santos Tower.&#10;&#10;2. Turismo&#10;Com uma aceleração absurda, ele é essencial para corridas.&#10;• The Camel's Toe (Las Venturas): Ele costuma aparecer no estacionamento deste cassino (que parece uma pirâmide).&#10;• Exportação: Após liberar a lista de exportação em San Fierro, ele pode ser obtido no guindaste do navio em dias específicos.&#10;&#10;3. Bullet&#10;Um dos favoritos pela sua estabilidade e design baseado no Ford GT40.&#10;• Burger Shot (Juniper Hollow, San Fierro): Estacionado no pátio do restaurante.&#10;• Escola de Pilotagem: Se você conseguir Medalha de Prata em todos os testes da Driving School (Las Venturas), um Bullet aparecerá permanentemente no estacionamento da escola.&#10;&#10;🚙 Veículos Especiais e Utilitários&#10;4. Sandking (O Rei do Off-road)&#10;Este SUV de suspensão alta é raro e excelente para o deserto.&#10;• The Big Ear (Deserto): Ele fica bem embaixo da enorme antena parabólica no deserto, perto de Fort Carson.&#10;&#10;5. Monster Truck&#10;Quer passar por cima de qualquer trânsito?&#10;• Trailer do Flint Range: Fica em uma área rural ao sul de San Fierro.&#10;• Casa do Mike Toreno: Aparece lá após completar as missões dele (junto com as armas que citei antes).&#10;&#10;6. Phoenix&#10;Este é tecnicamente um dos carros mais raros, pois raramente aparece no trânsito comum.&#10;• Corridas de Rua: A forma mais fácil de conseguir um é durante as missões de corrida em San Fierro; você 'rouba' o carro da corrida e o guarda na sua garagem em vez de terminar a prova.">
+                    <img src="carros.jfif" alt="CJ e os membros da Grove Street encostados em um carro">
+                    <h3>Carros Raros</h3>
+                    <p>Guia definitivo para encontrar o Infernus, Turismo, Bullet e outros veículos escondidos.</p>
+                    <button class="btn-card">Ler Dica Completa</button>
+                </article>
+
+                <article class="card" data-title="Detonado: Missões" data-desc="1. Wrong Side of the Tracks (A Missão do Trem)&#10;O erro mais comum aqui é ficar colado na lateral do trem. Se você ficar muito perto, o Smoke vai atirar na lataria do vagão em vez de acertar os Vagos.&#10;&#10;• O Segredo da Distância: Mantenha a moto na extremidade direita do trilho (quase na beirada da terra). Isso dá ao Big Smoke o ângulo perfeito para ele atirar por cima da borda do vagão e acertar as cabeças dos inimigos.&#10;• Mantenha a Velocidade: Não tente ultrapassar a locomotiva; fique emparelhado com o primeiro vagão.&#10;• O Atalho do Telhado (Opcional): Se você estiver com dificuldade, logo no início, você pode subir na passarela que passa por cima dos trilhos e pular com a moto em cima do trem. Se conseguir estacionar lá em cima, você mesmo pode descer da moto e matar os Vagos rapidamente.&#10;&#10;2. Just Business (A Missão de Tiro com o Smoke)&#10;Essa é a missão onde você está na garupa da moto enquanto o Smoke pilota pelos canais de esgoto de Los Santos.&#10;&#10;• Priorize os Pneus: Quando os carros e motos começarem a perseguir vocês, atire primeiro nos pneus. Isso faz os veículos capotarem ou pararem instantaneamente, poupando munição e tempo.&#10;• Foque nos Atiradores: Nas caminhonetes, mate primeiro o cara que está na caçamba atirando em você.&#10;• O Caminhão de Combustível: Em certo ponto, um caminhão grande vai aparecer. Não perca tempo atirando na cabine; mire diretamente no tanque de combustível entre as rodas para uma explosão rápida.&#10;• Saúde da Moto: Fique de olho na barra de vida da moto. Se vir que o motor está pegando fogo, você precisa ser muito mais agressivo nos tiros para limpar o caminho rápido.">
+                    <img src="gordao.jfif" alt="Big Smoke fumando um charuto">
+                    <h3>Detonado: Missões</h3>
+                    <p>Estratégias para passar as missões clássicas "Wrong Side of the Tracks" e "Just Business".</p>
+                    <button class="btn-card">Ler Dica Completa</button>
+                </article>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Guia GTA San Andreas. Feito para o Trabalho Prático 1.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
